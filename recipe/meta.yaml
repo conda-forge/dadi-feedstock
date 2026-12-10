@@ -1,5 +1,5 @@
 {% set name = "dadi" %}
-{% set version = "2.4.5" %}
+{% set version = "2.5.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: a402c21df6e7a1883be2bb566b9bbcfca334286582a4fd430f716ab3393861fe
+  sha256: 26961c94880821b4c24e4da239b53dd9c4a1e5a1c29713b64c3c043edb7b7fa1
 
 build:
   number: 0
